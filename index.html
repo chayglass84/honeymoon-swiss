@@ -19,7 +19,7 @@
     --ok-bg:#1d3a27; --ok-ink:#a5e0b4; --warn-bg:#40320f; --warn-ink:#f0d08a;
     --disc-bg:#1d3355; --disc-ink:#b5cff5; --no-bg:#2e3238; --no-ink:#b3b8c0;
   }
-  :root:not([data-theme="light"]) .leaflet-tile-pane{filter:brightness(.78) contrast(1.05) saturate(.85)}
+  :root:not([data-theme="light"]) .leaflet-tile-pane{filter:saturate(.3) brightness(.7) contrast(.95);opacity:.75}
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -83,6 +83,7 @@ dialog::backdrop{background:rgba(0,0,0,.5)}
 .verify p{margin:6px 0 0}
 .srcs a,.verify a{color:var(--accent)}
 .legend-note{font-size:12.5px;color:var(--muted);margin:22px 0 0}
+.leaflet-tile-pane{filter:saturate(.3) contrast(.85) brightness(1.08);opacity:.6}
 .leaflet-tooltip.rt{font-weight:600}
 </style>
 </head>
@@ -138,7 +139,7 @@ const CATEGORIES = [
   {id:'lifts', label:'🚡 Cable cars & funiculars', on:true},
   {id:'boats', label:'⛴ Lake boats & cruises', on:true},
   {id:'buses', label:'🚌 Scenic buses', on:true},
-  {id:'gateways', label:'✈️ Airports & gateways', on:true},
+  {id:'gateways', label:'✈️ Airports & gateways', on:false},
   {id:'other', label:'Sights, food & drink (later)', soon:true},
 ];
 const CAT_COLORS = {
@@ -632,7 +633,7 @@ const stopLayer = L.layerGroup().addTo(map);
 let selected = null;
 
 function styleFor(mode,color,active,dim){
-  const base = {color, weight:active?6:4, opacity:dim?0.25:0.9, lineCap:'round', lineJoin:'round'};
+  const base = {color, weight:active?6:4, opacity:dim?0.4:0.9, lineCap:'round', lineJoin:'round'};
   if(mode==='boat') base.dashArray='8 5 2 5';
   if(mode==='bus') base.dashArray='10 8';
   if(mode==='lift') base.dashArray='1 8';
