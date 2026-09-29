@@ -2,7 +2,7 @@
 
 An interactive map for planning a May/June 2027 honeymoon by train (Switzerland, the Dolomites, and nearby Austria, Germany and Italy).
 
-- Zoomable map with route lines for 22 scenic trains, 14 cable cars and funiculars, 10 lake boats and cruises, 6 scenic buses, plus gateway airports.
+- Zoomable map with route lines for 22 scenic trains, 14 cable cars and funiculars, 10 lake boats and cruises, 6 scenic buses, 15 mountain and nature spots (with walking effort and car-vs-no-car access), plus gateway airports.
 - Filter by category and by rail-pass coverage (Eurail/Interrail vs Swiss Travel Pass).
 - Condensed cards on the right; "Full details" opens a modal with costs (CHF/EUR with rough CAD), timing, seasons, reservations, tips and source links.
 - Each train is marked as checked, partly checked or unverified. Prices are 2026 figures, checked 29 Sep 2026; 2027 fares are not published yet.
